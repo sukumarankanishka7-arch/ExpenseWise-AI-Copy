@@ -1,0 +1,19 @@
+/* Colors come from .streamlit/config.toml, so light and dark both work. */
+.block-container { max-width: 1200px; padding-top: 3.5rem; }
+h1 { letter-spacing: -0.02em; }
+/* Equal-width digits keep money columns lined up. */
+[data-testid="stMetricValue"] { font-variant-numeric: tabular-nums; }
+
+/* Budget progress bars; the text under each bar also states the status. */
+.budget-track { height: 0.7rem; border-radius: 1rem; background: rgba(128, 140, 150, 0.25); overflow: hidden; }
+.budget-fill { height: 100%; }
+.budget-fill.ok { background: #2E9E63; }
+.budget-fill.near { background: #E0A21A; }
+.budget-fill.over { background: #D2493F; }
+
+/* Cards: long rupee amounts shrink or wrap instead of being cut off. */
+[data-testid="stMetric"] { box-shadow: 0 1px 4px rgba(20, 37, 43, 0.08); }
+[data-testid="stMetricValue"] { font-size: clamp(1.3rem, 2.2vw, 2rem); white-space: normal; }
+@media (max-width: 640px) {
+    .block-container { padding-left: 1rem; padding-right: 1rem; }
+}
